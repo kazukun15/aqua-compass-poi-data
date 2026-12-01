@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "R33": 9162,
+    "R34": 7506,
+    "R38": 5386
+  },
+  "dataIndexSha256": "389e373210285f5228652852bb30715eb43e99fa4ab9424979b9476d3d6cfc29",
+  "dataMonth": "202610",
+  "edition": "202612010000",
+  "kind": "monthly_registered_road_restrictions_not_live",
+  "licenseUrl": "https://www.jartic.or.jp/d/opendata/riyou_kiyaku.pdf",
+  "path": "restrictions/jartic-202612010000.gz",
+  "regions": {
+    "R33": {
+      "archiveSha256": "ee41624f563e91c5d9dee21a460143134fa2cb508890921ca917a8e479c55187",
+      "archiveUrl": "https://www.jartic.or.jp/d/opendata/202612010000/typeD_okayama.zip",
+      "csvByType": {
+        "11": 1211,
+        "12": 7627,
+        "4": 2,
+        "5": 353
+      },
+      "records": 9162,
+      "simpleScheduleWithDirection": 680
+    },
+    "R34": {
+      "archiveSha256": "2330a75a089686523c7b93ed997fdbed8b953a1846f0747b26c3ea4e9cc94b4d",
+      "archiveUrl": "https://www.jartic.or.jp/d/opendata/202612010000/typeD_hiroshima.zip",
+      "csvByType": {
+        "11": 1826,
+        "12": 5439,
+        "5": 644
+      },
+      "records": 7506,
+      "simpleScheduleWithDirection": 742
+    },
+    "R38": {
+      "archiveSha256": "a289e3e231f33050eb112b0cadb22d52bbf494bab2d86236c6e3f96e46f6d437",
+      "archiveUrl": "https://www.jartic.or.jp/d/opendata/202612010000/typeD_ehime.zip",
+      "csvByType": {
+        "11": 608,
+        "12": 4519,
+        "4": 262
+      },
+      "records": 5386,
+      "simpleScheduleWithDirection": 326
+    }
+  },
+  "releaseDate": "2026-12-01",
+  "retrievedDateJst": "2026-12-02",
+  "schemaVersion": 1,
+  "sha256": "97ce51565815a91205c75a82b5527050b94aef425dbdea45c4b2b62ba9d5015e",
+  "sizeBytes": 477993,
+  "source": "JARTIC交通規制情報をAQUA COMPASSが抽出・加工",
+  "sourceUrl": "https://www.jartic.or.jp/service/opendata/"
+}
