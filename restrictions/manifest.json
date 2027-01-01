@@ -1,17 +1,17 @@
 {
   "counts": {
     "R33": 9162,
-    "R34": 7506,
-    "R38": 5386
+    "R34": 7504,
+    "R38": 5383
   },
-  "dataMonth": "202610",
-  "edition": "202612010000",
+  "dataMonth": "202611",
+  "edition": "202701010000",
   "kind": "monthly_registered_road_restrictions_not_live",
   "licenseUrl": "https://www.jartic.or.jp/d/opendata/riyou_kiyaku.pdf",
-  "path": "restrictions/jartic-202612010000.gz",
-  "releaseDate": "2026-12-01",
+  "path": "restrictions/jartic-202701010000.gz",
+  "releaseDate": "2027-01-01",
   "schemaVersion": 1,
-  "sha256": "97ce51565815a91205c75a82b5527050b94aef425dbdea45c4b2b62ba9d5015e",
-  "sizeBytes": 477993,
+  "sha256": "c6a2a9ff5f56ba147b41a7a465dda80f5c23d29934d38c98a53b0976ac731562",
+  "sizeBytes": 477868,
   "sourceUrl": "https://www.jartic.or.jp/service/opendata/"
 }
